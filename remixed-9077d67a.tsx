@@ -114,6 +114,7 @@ const Portfolio = () => {
       description: "Core smart contract development for liquidity provisioning and protocol security. Building the future of decentralized finance on testnet.",
       tech: ["Solidity", "DeFi", "Smart Contracts", "Protocol Security"],
       link: "https://github.com/ameerozigi/elixir-project",
+      externalLink: "https://www.elixir.xyz/",
       impact: "Protocol Development & Security"
     },
     {
@@ -138,6 +139,7 @@ const Portfolio = () => {
       description: "Building user-controlled social network features. Creating developer onboarding materials and API integration tutorials.",
       tech: ["Protocol Integration", "API", "Social Graph", "Web3"],
       link: "https://github.com/ameerozigi/farcaster-integration",
+      externalLink: "https://www.farcaster.xyz/",
       impact: "Developer Onboarding"
     },
     {
@@ -146,7 +148,35 @@ const Portfolio = () => {
       description: "Developing open APIs for blockchain data indexing. Simplifying dApp data querying with custom subgraph implementations.",
       tech: ["GraphQL", "Indexing", "APIs", "Data Querying"],
       link: "https://github.com/ameerozigi/graph-subgraphs",
+      externalLink: "https://thegraph.com/",
       impact: "Enhanced dApp Performance"
+    },
+    {
+      title: "Osmosis",
+      category: "DeFi DEX",
+      description: "Building on the leading interchain DEX. Contributing to cross-chain liquidity and decentralized exchange infrastructure.",
+      tech: ["Cosmos SDK", "DeFi", "Cross-Chain", "Liquidity Pools"],
+      link: "https://github.com/ameerozigi",
+      externalLink: "https://osmosis.zone/",
+      impact: "Cross-Chain DeFi Innovation"
+    },
+    {
+      title: "Arweave",
+      category: "Permanent Storage",
+      description: "Working with permanent data storage solutions. Building decentralized applications with immutable data persistence.",
+      tech: ["Arweave", "Permanent Storage", "Web3", "Decentralized Storage"],
+      link: "https://github.com/ameerozigi",
+      externalLink: "https://www.arweave.org/",
+      impact: "Permanent Data Infrastructure"
+    },
+    {
+      title: "Lens Protocol",
+      category: "SocialFi Platform",
+      description: "Building on the decentralized social graph. Creating social applications with user-owned content and social primitives.",
+      tech: ["Lens Protocol", "SocialFi", "Web3 Social", "Decentralized Social"],
+      link: "https://github.com/ameerozigi",
+      externalLink: "https://www.lens.dev/",
+      impact: "Decentralized Social Innovation"
     }
   ];
 
@@ -371,10 +401,20 @@ const Portfolio = () => {
                    className="group p-6 bg-white/5 backdrop-blur-sm border border-purple-500/30 rounded-2xl hover:bg-purple-500/10 transition-all transform hover:scale-105 hover:shadow-xl hover:shadow-purple-500/20">
                 <div className="flex items-start justify-between mb-4">
                   <Code2 className="w-10 h-10 text-purple-400" />
-                  <button onClick={() => window.open(project.link, '_blank')}
-                     className="p-2 bg-white/5 rounded-full hover:bg-purple-500/20 transition-all cursor-pointer">
-                    <ExternalLink className="w-5 h-5" />
-                  </button>
+                  <div className="flex items-center space-x-2">
+                    {project.externalLink && (
+                      <button onClick={() => window.open(project.externalLink, '_blank')}
+                         className="p-2 bg-white/5 rounded-full hover:bg-purple-500/20 transition-all cursor-pointer"
+                         title="Visit Project Website">
+                        <ExternalLink className="w-5 h-5" />
+                      </button>
+                    )}
+                    <button onClick={() => window.open(project.link, '_blank')}
+                       className="p-2 bg-white/5 rounded-full hover:bg-purple-500/20 transition-all cursor-pointer"
+                       title="View on GitHub">
+                      <Github className="w-5 h-5" />
+                    </button>
+                  </div>
                 </div>
                 
                 <h3 className="text-2xl font-bold mb-2 font-display">{project.title}</h3>
