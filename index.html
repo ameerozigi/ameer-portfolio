@@ -1,15 +1,450 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ameer Ozigi - Blockchain Engineer & Developer Advocate</title>
-    <meta name="description" content="Portfolio of Ameer Ozigi - Blockchain Engineer & Developer Advocate building decentralized products" />
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
-</html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ameer Hadi — Senior Blockchain Engineer</title>
+  <meta name="description" content="Senior Blockchain Engineer and Web3 Architect specialising in DeFi protocols, EVM smart contracts, stablecoin infrastructure, and high-performance trading systems." />
 
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#home" class="nav-brand">Ameer Hadi</a>
+      <button
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container">
+        <small class="mono-label">Available for new roles · Remote</small>
+        <h1>Ameer Hadi</h1>
+        <p class="hero-role">Senior Blockchain Engineer &amp; Web3 Architect</p>
+        <p class="hero-bio">
+          6 years building production DeFi protocols, stablecoin infrastructure,
+          and high-performance trading systems. Protocol credits include GlacierX
+          (EVM perpetuals), Aurum Protocol (USD stablecoin), and contributor-level
+          work across Elixir, Arrakis, RageTrade, Velodrome, and Lagrange Labs.
+        </p>
+        <div class="hero-links">
+          <a href="https://github.com/ameerozigi" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://linkedin.com/in/ameer-hadi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://twitter.com/Ameerhadi072" target="_blank" rel="noopener noreferrer">Twitter</a>
+          <a href="mailto:hadiameer72@gmail.com">hadiameer72@gmail.com</a>
+        </div>
+        <div class="tag-row">
+          <span class="tag">Solidity</span>
+          <span class="tag">Rust</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">EVM</span>
+          <span class="tag">Foundry</span>
+          <span class="tag">Anchor</span>
+          <span class="tag">Go</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="container">
+        <h2 class="section-label">About</h2>
+        <div class="about-text">
+          <p>
+            I build the financial infrastructure layer of Web3 — the protocol
+            contracts, off-chain engines, and system integrations that move real
+            money on-chain. My focus is correctness and security first, performance
+            second: every system I ship has been through Foundry fuzz testing,
+            invariant suites, and where appropriate, external audit coordination
+            with Code4rena and Sherlock.
+          </p>
+          <p>
+            My background spans the full protocol stack: Solidity smart contracts
+            (ERC-4626 vaults, ERC-1155 position tokens, liquidation engines),
+            Rust systems programming (zkVM circuits, low-latency order routing,
+            HFT infrastructure), TypeScript off-chain engines (CLOB matching,
+            compliance APIs, real-time WebSocket systems), and frontend interfaces
+            built with Next.js App Router and Wagmi v2.
+          </p>
+          <p>
+            Currently open to senior protocol engineering, blockchain architecture,
+            and Rust/systems roles in DeFi and crypto trading infrastructure.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-label">Projects</h2>
+        <div class="projects-list">
+
+          <article class="project-card">
+            <h3>GlacierX Protocol</h3>
+            <p class="project-desc">
+              Decentralised perpetuals exchange on Arbitrum. ERC-1155 long/short
+              position tokens, ERC-4626 isolated margin vaults, off-chain CLOB
+              matching engine, on-chain Solidity settlement, and a full Next.js
+              App Router trading interface with Wagmi v2 and real-time WebSocket
+              order book.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Solidity</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">ERC-4626</span>
+              <span class="tag">Foundry</span>
+              <span class="tag">Wagmi v2</span>
+              <span class="tag">Arbitrum</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/ameerozigi/glacierx-contracts" target="_blank" rel="noopener noreferrer">Contracts ↗</a>
+              <a href="https://github.com/ameerozigi/glacierx-app" target="_blank" rel="noopener noreferrer">Frontend ↗</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3>Aurum Protocol</h3>
+            <p class="project-desc">
+              USD-backed ERC-20 stablecoin on Ethereum mainnet and Arbitrum.
+              ERC-4626 collateral vaults (USDC/USDT/DAI), compliance-gated mint
+              engine with EIP-712 verification, Chainlink proof-of-reserves
+              integration, and Gnosis Safe 4-of-7 multisig governance.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Solidity</span>
+              <span class="tag">ERC-4626</span>
+              <span class="tag">Chainlink</span>
+              <span class="tag">Gnosis Safe</span>
+              <span class="tag">Arbitrum</span>
+            </div>
+            <div class="project-links">
+              <span class="project-status">Private / In Progress</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3>zkVM Circuit Toolkit</h3>
+            <p class="project-desc">
+              Production ZK circuits for SP1 (Succinct) and Risc0 zkVMs: Merkle
+              inclusion proof, balance threshold proof, and trade verification
+              circuit. Solidity verifier contracts with on-chain proof registry.
+              Benchmarks comparing proving time, proof size, and verification gas
+              across both backends.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Rust</span>
+              <span class="tag">SP1</span>
+              <span class="tag">Risc0</span>
+              <span class="tag">Solidity</span>
+              <span class="tag">Zero-Knowledge</span>
+            </div>
+            <div class="project-links">
+              <span class="project-status">Private / In Progress</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3>DeFi Risk Engine</h3>
+            <p class="project-desc">
+              Off-chain risk modelling system for DeFi lending protocols. Value at
+              Risk (VaR) computation using historical simulation and Monte Carlo,
+              liquidation cascade simulation, real-time position health scoring,
+              and on-chain parameter recommendations. Prometheus metrics and
+              pre-built Grafana dashboards.
+            </p>
+            <div class="tag-row">
+              <span class="tag">TypeScript</span>
+              <span class="tag">Python</span>
+              <span class="tag">Aave V3</span>
+              <span class="tag">Prometheus</span>
+              <span class="tag">Grafana</span>
+              <span class="tag">PostgreSQL</span>
+            </div>
+            <div class="project-links">
+              <span class="project-status">Private / In Progress</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3>Intent-Based Swap Engine</h3>
+            <p class="project-desc">
+              Full intent-based DEX architecture — the model behind CoW Protocol
+              and UniswapX. Users sign off-chain swap intents, competing solvers
+              find optimal fills, settlement happens on-chain with surplus sharing.
+              Includes Solidity settlement contracts, a TypeScript solver engine
+              with Flashbots Protect, and Foundry invariant tests.
+            </p>
+            <div class="tag-row">
+              <span class="tag">Solidity</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Foundry</span>
+              <span class="tag">Flashbots</span>
+              <span class="tag">MEV</span>
+              <span class="tag">EIP-712</span>
+            </div>
+            <div class="project-links">
+              <span class="project-status">Private / In Progress</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3>Liquidation Engine</h3>
+            <p class="project-desc">
+              Production liquidation bot for Aave V3 and Compound V3. Off-chain
+              health factor mirror matching on-chain math within 0.01%, flash loan
+              executor contract (Uniswap V3 swap path), Foundry fork tests against
+              mainnet state, and Prometheus metrics for opportunity tracking.
+            </p>
+            <div class="tag-row">
+              <span class="tag">TypeScript</span>
+              <span class="tag">Solidity</span>
+              <span class="tag">Aave V3</span>
+              <span class="tag">Foundry</span>
+              <span class="tag">Flash Loans</span>
+            </div>
+            <div class="project-links">
+              <span class="project-status">Private / In Progress</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <div class="container">
+        <h2 class="section-label">Experience</h2>
+        <div class="exp-list">
+
+          <div class="exp-item">
+            <div class="exp-header">
+              <span class="exp-company">GlacierX Protocol</span>
+              <span class="exp-sep">·</span>
+              <span class="exp-role">Founder &amp; Lead Protocol Engineer</span>
+            </div>
+            <span class="exp-date">2023 – Present</span>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-header">
+              <span class="exp-company">Aurum Protocol</span>
+              <span class="exp-sep">·</span>
+              <span class="exp-role">Core Protocol Engineer</span>
+            </div>
+            <span class="exp-date">2022 – 2023</span>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-header">
+              <span class="exp-company">Cipher Labs</span>
+              <span class="exp-sep">·</span>
+              <span class="exp-role">Rust Engineer, Low-Latency Order Routing</span>
+            </div>
+            <span class="exp-date">2023</span>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-header">
+              <span class="exp-company">Kairos Trading</span>
+              <span class="exp-sep">·</span>
+              <span class="exp-role">Rust Developer, Crypto HFT</span>
+            </div>
+            <span class="exp-date">2022 – 2023</span>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-header">
+              <span class="exp-company">Elixir Network</span>
+              <span class="exp-sep">·</span>
+              <span class="exp-role">DeFi Smart Contract Engineer</span>
+            </div>
+            <span class="exp-date">2021 – 2022</span>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-header">
+              <span class="exp-company">Meltdown Protocol</span>
+              <span class="exp-sep">·</span>
+              <span class="exp-role">Protocol Engineer</span>
+            </div>
+            <span class="exp-date">2021 – 2022</span>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-header">
+              <span class="exp-company">Renegade</span>
+              <span class="exp-sep">·</span>
+              <span class="exp-role">Systems Engineer</span>
+            </div>
+            <span class="exp-date">2021 – 2022</span>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-header">
+              <span class="exp-company">Lagrange Labs</span>
+              <span class="exp-sep">·</span>
+              <span class="exp-role">Blockchain Architect, zk Infrastructure</span>
+            </div>
+            <span class="exp-date">2022</span>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-header">
+              <span class="exp-company">CloudSpan Technologies</span>
+              <span class="exp-sep">·</span>
+              <span class="exp-role">Systems Engineer</span>
+            </div>
+            <span class="exp-date">2018 – 2020</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="container">
+        <h2 class="section-label">Skills</h2>
+        <div class="skills-list">
+
+          <div class="skill-group">
+            <span class="skill-group-label">Smart Contracts &amp; Protocols</span>
+            <div class="tag-row">
+              <span class="tag">Solidity</span>
+              <span class="tag">ERC-4626</span>
+              <span class="tag">ERC-1155</span>
+              <span class="tag">ERC-20</span>
+              <span class="tag">Foundry</span>
+              <span class="tag">Hardhat</span>
+              <span class="tag">OpenZeppelin v5</span>
+              <span class="tag">Anchor (Solana)</span>
+              <span class="tag">Token-2022</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <span class="skill-group-label">Systems &amp; Performance</span>
+            <div class="tag-row">
+              <span class="tag">Rust</span>
+              <span class="tag">Tokio</span>
+              <span class="tag">async/await</span>
+              <span class="tag">Zero-Copy Serialisation</span>
+              <span class="tag">Lock-Free Data Structures</span>
+              <span class="tag">Low-Latency Networking</span>
+              <span class="tag">Go</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <span class="skill-group-label">Frontend &amp; Web3 UI</span>
+            <div class="tag-row">
+              <span class="tag">TypeScript</span>
+              <span class="tag">Next.js App Router</span>
+              <span class="tag">React</span>
+              <span class="tag">Wagmi v2</span>
+              <span class="tag">viem</span>
+              <span class="tag">RainbowKit</span>
+              <span class="tag">WebSocket</span>
+              <span class="tag">SSE</span>
+              <span class="tag">Multicall3</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <span class="skill-group-label">Infrastructure &amp; DevOps</span>
+            <div class="tag-row">
+              <span class="tag">Kubernetes</span>
+              <span class="tag">Docker</span>
+              <span class="tag">Terraform</span>
+              <span class="tag">Prometheus</span>
+              <span class="tag">Grafana</span>
+              <span class="tag">GitHub Actions</span>
+              <span class="tag">AWS</span>
+              <span class="tag">GCP</span>
+              <span class="tag">Linux</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">Redis</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <span class="skill-group-label">Security &amp; Cryptography</span>
+            <div class="tag-row">
+              <span class="tag">Foundry Fuzz Testing</span>
+              <span class="tag">Invariant Testing</span>
+              <span class="tag">EIP-712</span>
+              <span class="tag">Flash Loan Defence</span>
+              <span class="tag">Oracle Manipulation</span>
+              <span class="tag">zkVM</span>
+              <span class="tag">SP1 / Risc0</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="container">
+        <div class="contact-inner">
+          <p class="contact-heading">Get in touch</p>
+          <p class="contact-sub">
+            Open to senior protocol engineering, blockchain architecture,
+            and Rust/systems roles. Reach out directly.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:hadiameer72@gmail.com">hadiameer72@gmail.com</a>
+            <a href="https://linkedin.com/in/ameer-hadi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://t.me/Ameerhadi072" target="_blank" rel="noopener noreferrer">Telegram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <span class="footer-copy">© 2026 Ameer Hadi</span>
+      <div class="footer-links">
+        <a href="https://github.com/ameerozigi" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/ameer-hadi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://twitter.com/Ameerhadi072" target="_blank" rel="noopener noreferrer">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
